@@ -1,6 +1,6 @@
 {
   "name": "superpowers-lab",
-  "description": "Experimental skills for Claude Code Superpowers - new techniques and tools under development",
+  "description": "Experimental skills for Claude Code Superpowers - new techniques and tools under development, plus data engineering skills for profiling, contracts, metadata, incidents, quality, reconciliation, impact, review, documentation, cost, testing, knowledge refresh and migration",
   "version": "0.5.0",
   "author": {
     "name": "Jesse Vincent",
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/obra/superpowers-lab",
   "repository": "https://github.com/obra/superpowers-lab",
   "license": "MIT",
-  "keywords": ["skills", "experimental", "interactive-commands", "tmux", "terminal-automation", "mcp", "mcp-cli", "code-quality", "duplicate-detection", "refactoring", "windows", "vm", "docker"]
+  "keywords": ["skills", "experimental", "interactive-commands", "tmux", "terminal-automation", "mcp", "mcp-cli", "code-quality", "duplicate-detection", "refactoring", "windows", "vm", "docker", "data-engineering", "data-quality", "data-contracts", "incidents"]
 }

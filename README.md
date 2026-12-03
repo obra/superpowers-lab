@@ -61,6 +61,10 @@ Create, manage, or connect to a headless Windows 11 VM running in Docker with KV
 
 See [skills/windows-vm/SKILL.md](skills/windows-vm/SKILL.md) for full documentation.
 
+### Data engineering
+
+The plugin includes 16 data engineering skills: `profile`, `contract`, `metadata`, `incident`, `quality`, `reconcile`, `impact`, `test-data`, `pr-review`, `toolkit`, `big-review`, `cost-review`, `data-product`, `docs`, `knowledge-refresh`, and `migration`. Each skill documents its inputs, steps, outputs, reads, writes, and boundaries in `skills/<skill>/SKILL.md`.
+
 ## Installation
 
 ```bash
